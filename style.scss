@@ -1,0 +1,65 @@
+@font-face{
+    font-family: 'text1';
+    src: url('./static/RobotoMono-Light.ttf');
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+}
+h1{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 7rem;
+    color: white;
+    font-family: 'text1', monospace;
+    opacity: 0.5;
+    
+}
+main{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    section{
+         height: 100%;
+         flex-grow: 1;
+        // background-color: teal;
+        // border: 10px solid black;
+    }
+    section:hover{
+        flex-grow: 2;
+        transition: flex-grow 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
+    }
+
+    section:nth-child(1){
+        background-image: url("https://i.pinimg.com/1200x/a4/36/77/a43677797323cdb858ab2788697b19a0.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+    section:nth-child(2){
+        background-image: url("https://i.pinimg.com/736x/ec/ea/d8/ecead8262a1ce9b3e0ecae1b9c2ad17b.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+    section:nth-child(3){
+        background-image: url("https://i.pinimg.com/736x/51/4e/ba/514ebacaeee0c8b00539afe21bce2e3f.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+    section:nth-child(4){
+        background-image: url("https://i.pinimg.com/1200x/98/b6/d3/98b6d388ed3f0813d15a5de4865e7f2b.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+    section:nth-child(5){
+        background-image: url("https://i.pinimg.com/736x/fd/b6/da/fdb6dac620358c0882bf00a59ab7af40.jpg");
+        background-size: cover;
+        background-position: center;
+    }
+}
